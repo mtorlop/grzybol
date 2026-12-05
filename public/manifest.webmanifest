@@ -1,0 +1,32 @@
+{
+  "id": "/",
+  "name": "GRZYBOL",
+  "short_name": "GRZYBOL",
+  "description": "GRZYBOL9000 — projekt autorskiego lokalizatora leśnego GPS.",
+  "lang": "pl",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#0c130e",
+  "theme_color": "#0c130e",
+  "icons": [
+    {
+      "src": "/assets/icons/grzybol-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icons/grzybol-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/assets/icons/grzybol-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
